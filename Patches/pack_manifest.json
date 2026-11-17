@@ -483,6 +483,16 @@
         "engine 9018"
       ],
       "requires": []
+    },
+    {
+      "order": 49,
+      "file": "BUG_Trbillon_24.sql",
+      "description": "2024 Bugatti Tourbillon (custom model on the Valkyrie rig; own engine 9019 8.3L V16 1800 hp combined, Chiron drivetrain AWD 44/56 + RWD conversion, locked aero rows, two wing modes, $0 car-local rows)",
+      "adds": [
+        "car 9544",
+        "engine 9019"
+      ],
+      "requires": []
     }
   ],
   "cars": [
@@ -1819,6 +1829,61 @@
         "91cb2fd76a793b5fe4b9b7646026aa75",
         "a5b7a25b9137af3668a9f8e47e1bbe09"
       ]
+    },
+    {
+      "id": 9544,
+      "media": "BUG_Trbillon_24",
+      "name": "2024 Bugatti Tourbillon",
+      "source": "custom model (Bugatti Tourbillon, Blender scene Asset 2\\Tourbillon.blend) exported by scripts/export_tourbillon.py on the stock AST_Valkyrie_23 animation / sidecar donor; rows = stock AST_Valkyrie_23 clone + scripts/tourbillon_rows.py (own engine 9019 8.3L V16 with the approved combined V16 + electric curve, the pack Chiron's drivetrain with a 44/56 split + RWD conversion, Valkyrie stock / AMR Pro race suspension, Cayman WTA steering rows, AMR Pro brakes, locked wing / splitter rows, 1995 kg)",
+      "files": [
+        "mediapc/Cars/BUG_Trbillon_24.zip",
+        "mediapc/Audio/ModularCars/BUG_Trbillon_24-Engine.xml (the USER's tuned sound pair, copied from the game folder 2026-11-15, Engine.xml again 2026-11-16 and 2026-11-17; originally the pack Chiron's pair)",
+        "mediapc/Audio/ModularCars/BUG_Trbillon_24-Model.xml (the USER's tuned sound pair, copied from the game folder 2026-11-15; originally the pack Chiron's pair)",
+        "Patches/BUG_Trbillon_24.sql",
+        "mediapc/Stripped/RC0/Thumbnail_9544_Big.swatchbin (the game's own Autoshow render from the user's cache, 2026-11-17)"
+      ],
+      "make": {
+        "id": 58,
+        "code": "BUG",
+        "name": "Bugatti"
+      },
+      "manifest_entries": [
+        "game:/media/cars/bug_trbillon_24.zip"
+      ],
+      "anim_config_lines": [
+        "SkeletonDictionary, game:/media/cars/bug_trbillon_24/Scene/animations/Mojo/skeleton.skeld",
+        "ClipDictionary, game:/media/cars/bug_trbillon_24/Scene/animations/Mojo/clip/carclips_9544.clipd",
+        "NetworkDictionary, game:/media/cars/bug_trbillon_24/Scene/animations/Mojo/network.netd"
+      ],
+      "thumbnail": "mediapc/Stripped/RC0/Thumbnail_9544_Big.swatchbin (the game's own Autoshow render from the user's cache dcc45093, 2026-11-17 00:10, 670x376; BC7 mode-6 by Tools/active/bc7_mode6.py)",
+      "build": {
+        "zip": "BUG_Trbillon_24.v21",
+        "md5": "2c8c7703d1b12622fa037b908bf35522",
+        "pipeline": "scripts/export_tourbillon.py: Blender dump (336 objects) -> 42 body models + 8 brake models (the model's own rotors / callipers) + own rims on the Valkyrie skeleton (80 bones, 11 new); artist textures on textured-plastic clones, paint groups on carPaint clones, native glass + interior rain panes, lamp emitters; clips from the FH6_RIG previews (doors + struts, hood, wiper, needles) + the pack Chiron's wing clips; per-car network.netd (CarAeroNetworkBespoke_9544 two modes, CarGaugesNetworkBespoke_9544 with a throttle needle); validate_output passed -> BUG_Trbillon_24.v2: v2: track 2.068 / 2.047, plain cabin glass, calliper paint instances, brake light (69) back, plate lamp removed, plates baked into the models, seat + hand dials -> BUG_Trbillon_24.v3: v3: donor wheel entries left alone, hubs / brakes / wheel locators on the model wheel centres -> BUG_Trbillon_24.v4: v4: Valkyrie rig convention - hub / spindle at the wheel outer face, wheel entry at the donor offset -> BUG_Trbillon_24.v5: v5: AO boxes inside the bumper, licence plate only, native carbon, grille normal maps, driver dials -> BUG_Trbillon_24.v6: v6: roof_accent + steering piece in Body Paint Group 3, brakes in the stock convention, carbon tiling 94, yoke, camera / seat dials, gauge glass dropped, mesh_507 inner barrel -> BUG_Trbillon_24.v7: v7: carbon tiling 60, player +3 cm, hands down 4 cm / apart 5 cm, gauge parts fully rough, gauge glass back -> BUG_Trbillon_24.v8: v8: gauge cover glass dropped again, hands apart another 5 cm -> BUG_Trbillon_24.v9: v9: ReclineAmount -0.4 -> BUG_Trbillon_24.v10: v10: hands forward 1.2 cm, apart 2 cm; audio pair = the user's -> BUG_Trbillon_24.v11: v11: hands apart 0.75 cm; seat cameras 3 cm left, 4 cm up, 5 cm forward -> BUG_Trbillon_24.v12: v12: interior models without the windshield-reflection draw group; donor wiper fan textures dropped (gradient only) -> BUG_Trbillon_24.v13: v13: the artist's inner windshield pane (mesh_1237) is the interior rain pane; no reflective clear-glass copy -> BUG_Trbillon_24.v14: v14: three stray pieces (1 triangle of mesh_1216, 2 pieces of mesh_1221) merged into the wiper arm -> BUG_Trbillon_24.v15: v15 texture fix: model normal maps (16) + roughness/metal maps on every artist clone, Roughness_Shift 0 / Normal_Intensity 1, renamed + split scene, icon alpha decals, gauge glass back on the FH6 stock gls_clear -> BUG_Trbillon_24.v16: v16: '_interior_' name tag = interior treatment (door interiors in their own models on the donor doorCard entry, white vertex colours, no dirt/damage flags); gauge glass back at the gauges -> BUG_Trbillon_24.v17: v17 EXPERIMENT A: draw_groups 5 on taillights_a, wing_a and the body model holding mesh_1216 (test whether the lamps stop reflecting in the panels) -> BUG_Trbillon_24.v18: v18 EXPERIMENT B: carbon = the Valkyrie exterior carbon instance (bumperR_a carbonFiber_custom); experiment A removed -> BUG_Trbillon_24.v19: v19: experiment B removed (carbon back to the tuned engine-bay clone); gauge glass carbin entry = stock (assembly Gauges, lod 3) -> BUG_Trbillon_24.v20: v20: gauge glass dropped again (user: it was better without it) -> BUG_Trbillon_24.v21: v21: aero mode B = static DEPLOYED (wing_open held, air brake >= 100 mph braking kept); otherwise = v20 (texture fix, interior name-tag rule, no gauge glass)"
+      },
+      "status": "BUG_Trbillon_24.v21 INSTALLED 2026-11-17 (test pending)",
+      "build_history": [
+        "20429a5e8418fb2751dbd0b53a5c87b4",
+        "8d834a961349e727654409d6e24aba52",
+        "64bbe94b07160ff4ec32c65722918f5e",
+        "08c8578fb80046fd9ffa58055c80dcd4",
+        "6aa819a9517aa4cf191c902de42d45e0",
+        "6b29172230af05131197f5182a109bd8",
+        "bb274186cb8afe9a6aba8d2d100167d9",
+        "8af13b89f3def85b9d4529b126897008",
+        "016e6adab41a183fe654d90df321f246",
+        "5a702e8ac9657e3b0b716dd026647e1b",
+        "ce964d3dde08a55c7a19762bd44a2ca4",
+        "7e8e5e2d7075a329064a5b2399404699",
+        "e9de07101824df6e8fcd22c7b798f267",
+        "06765b5a454642b0d9054ea37e1c99ef",
+        "bef141a258d41fadeb5b5f82852fca13",
+        "ffb769b05a9dfc7025ac8160645cfd94",
+        "d6c26ee83c073a8969590f8b4f1f796c",
+        "dfd1a130473ed59de244a8fbd25ca75f",
+        "64896a369714a3dad7868a7185d9f9d9",
+        "1a55b0e118cc5d3a75c1fdcb32ee854b"
+      ]
     }
   ],
   "shared_files": [
@@ -1969,6 +2034,22 @@
       ],
       "backup": "Z:\\Forza\\MyMods\\Porsche Mission S\\work\\audio_pack_pre_user_sound_20261106",
       "note": "Mission S sound (user)"
+    },
+    {
+      "date": "2026-11-16",
+      "synced_from_game": [
+        "BUG_Trbillon_24-Engine.xml"
+      ],
+      "backup": "Z:\\Forza\\MyMods\\Bugatti Tourbillon\\work\\build\\BUG_Trbillon_24\\backup_pack_audio_20261116_130641",
+      "note": "Tourbillon sound (user edit in the game folder; Model.xml was already identical)"
+    },
+    {
+      "date": "2026-11-17",
+      "synced_from_game": [
+        "BUG_Trbillon_24-Engine.xml"
+      ],
+      "backup": "Z:\\Forza\\MyMods\\Bugatti Tourbillon\\work\\build\\BUG_Trbillon_24\\backup_pack_ship_20261117_001531",
+      "note": "Tourbillon sound (user edit in the game folder, shipped)"
     }
   ],
   "shared_zips": [
