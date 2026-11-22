@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- F16 car sound. The whole engine-sim sound is in ONE set, ES_F16_Eng, on the Engine channel.
+     Exhaust and Intake are left empty on purpose so the sound is not doubled.
+     To layer a stock set back in, put its name in Stock/Street/Sport/Race on that channel,
+     e.g. Name="Intake" Stock="G_F6NM_European_Race_6_Int" ... -->
+<ModularCar>
+  <GranularEngine>
+    <Parameter Name="RPMScalar" Stock="0.95" Street="0.95" Sport="0.95" Race="0.95" />
+    <Channel Name="Engine" Stock="ES_F16_Eng" Street="ES_F16_Eng" Sport="ES_F16_Eng" Race="ES_F16_Eng" />
+    <Channel Name="Exhaust" />
+    <Channel Name="Intake" />
+    <Channel Name="InternalL" />
+    <Channel Name="InternalR" />
+    <Channel Name="Turbo" Profile="RST_TBO_Big_SportMax" />
+    <Channel Name="SuperCSC" Profile="Race" />
+    <Channel Name="SuperDSC" Profile="Race" />
+    <Channel Name="Transmission" Profile="Race" />
+  </GranularEngine>
+  <Properties>
+    <Property Name="EngineBank" Value="GS_ModularCar" />
+    <Property Name="Burbles" Value="ModernW12SportsCar" />
+    <Property Name="Backfire" Value="RST_BF_DE_Modern_V10_Race_S1" />
+    <Property Name="AntiLag" Value="RST_BF_DE_Modern_V10_Race_S1" />
+    <Property Name="TurboBOV" Value="RST_BOV_Supercar_Psht" />
+    <Property Name="CentrifugalBOV" Value="Race" />
+    <Property Name="ThrottleBody" Value="ThrottleBody_Modern" />
+    <Property Name="Limiter" Value="Limiter_Modern" />
+    <Property Name="GearCrack" Value="GearCrack_DSG" />
+  </Properties>
+</ModularCar>

@@ -493,6 +493,26 @@
         "engine 9019"
       ],
       "requires": []
+    },
+    {
+      "order": 50,
+      "file": "POR_KamiParticle_95.sql",
+      "description": "1995 Porsche 911 Turbo \"God Particle\" (custom model + FM GT2 interior; engine 9602 URBN 9.1 2F16 1995 hp + plates, Exige WTAC chassis rows, RWD + AWD conversion, $0 car-local rows)",
+      "adds": [
+        "car 9545",
+        "engine 9602"
+      ],
+      "requires": []
+    },
+    {
+      "order": 51,
+      "file": "BUG_BolideLanzante_24.sql",
+      "description": "2024 Bugatti Bolide (custom model on the Valkyrie AMR Pro rig; own engine 9020 8.0L W16 1600 PS, Chiron drivetrain AWD + RWD conversion, AMR Pro rows, $0 car-local rows)",
+      "adds": [
+        "car 9546",
+        "engine 9020"
+      ],
+      "requires": []
     }
   ],
   "cars": [
@@ -1857,11 +1877,11 @@
       ],
       "thumbnail": "mediapc/Stripped/RC0/Thumbnail_9544_Big.swatchbin (the game's own Autoshow render from the user's cache dcc45093, 2026-11-17 00:10, 670x376; BC7 mode-6 by Tools/active/bc7_mode6.py)",
       "build": {
-        "zip": "BUG_Trbillon_24.v21",
-        "md5": "2c8c7703d1b12622fa037b908bf35522",
-        "pipeline": "scripts/export_tourbillon.py: Blender dump (336 objects) -> 42 body models + 8 brake models (the model's own rotors / callipers) + own rims on the Valkyrie skeleton (80 bones, 11 new); artist textures on textured-plastic clones, paint groups on carPaint clones, native glass + interior rain panes, lamp emitters; clips from the FH6_RIG previews (doors + struts, hood, wiper, needles) + the pack Chiron's wing clips; per-car network.netd (CarAeroNetworkBespoke_9544 two modes, CarGaugesNetworkBespoke_9544 with a throttle needle); validate_output passed -> BUG_Trbillon_24.v2: v2: track 2.068 / 2.047, plain cabin glass, calliper paint instances, brake light (69) back, plate lamp removed, plates baked into the models, seat + hand dials -> BUG_Trbillon_24.v3: v3: donor wheel entries left alone, hubs / brakes / wheel locators on the model wheel centres -> BUG_Trbillon_24.v4: v4: Valkyrie rig convention - hub / spindle at the wheel outer face, wheel entry at the donor offset -> BUG_Trbillon_24.v5: v5: AO boxes inside the bumper, licence plate only, native carbon, grille normal maps, driver dials -> BUG_Trbillon_24.v6: v6: roof_accent + steering piece in Body Paint Group 3, brakes in the stock convention, carbon tiling 94, yoke, camera / seat dials, gauge glass dropped, mesh_507 inner barrel -> BUG_Trbillon_24.v7: v7: carbon tiling 60, player +3 cm, hands down 4 cm / apart 5 cm, gauge parts fully rough, gauge glass back -> BUG_Trbillon_24.v8: v8: gauge cover glass dropped again, hands apart another 5 cm -> BUG_Trbillon_24.v9: v9: ReclineAmount -0.4 -> BUG_Trbillon_24.v10: v10: hands forward 1.2 cm, apart 2 cm; audio pair = the user's -> BUG_Trbillon_24.v11: v11: hands apart 0.75 cm; seat cameras 3 cm left, 4 cm up, 5 cm forward -> BUG_Trbillon_24.v12: v12: interior models without the windshield-reflection draw group; donor wiper fan textures dropped (gradient only) -> BUG_Trbillon_24.v13: v13: the artist's inner windshield pane (mesh_1237) is the interior rain pane; no reflective clear-glass copy -> BUG_Trbillon_24.v14: v14: three stray pieces (1 triangle of mesh_1216, 2 pieces of mesh_1221) merged into the wiper arm -> BUG_Trbillon_24.v15: v15 texture fix: model normal maps (16) + roughness/metal maps on every artist clone, Roughness_Shift 0 / Normal_Intensity 1, renamed + split scene, icon alpha decals, gauge glass back on the FH6 stock gls_clear -> BUG_Trbillon_24.v16: v16: '_interior_' name tag = interior treatment (door interiors in their own models on the donor doorCard entry, white vertex colours, no dirt/damage flags); gauge glass back at the gauges -> BUG_Trbillon_24.v17: v17 EXPERIMENT A: draw_groups 5 on taillights_a, wing_a and the body model holding mesh_1216 (test whether the lamps stop reflecting in the panels) -> BUG_Trbillon_24.v18: v18 EXPERIMENT B: carbon = the Valkyrie exterior carbon instance (bumperR_a carbonFiber_custom); experiment A removed -> BUG_Trbillon_24.v19: v19: experiment B removed (carbon back to the tuned engine-bay clone); gauge glass carbin entry = stock (assembly Gauges, lod 3) -> BUG_Trbillon_24.v20: v20: gauge glass dropped again (user: it was better without it) -> BUG_Trbillon_24.v21: v21: aero mode B = static DEPLOYED (wing_open held, air brake >= 100 mph braking kept); otherwise = v20 (texture fix, interior name-tag rule, no gauge glass)"
+        "zip": "BUG_Trbillon_24.v23",
+        "md5": "c37a4fe43d95a8475587f3870a87835d",
+        "pipeline": "scripts/export_tourbillon.py: Blender dump (336 objects) -> 42 body models + 8 brake models (the model's own rotors / callipers) + own rims on the Valkyrie skeleton (80 bones, 11 new); artist textures on textured-plastic clones, paint groups on carPaint clones, native glass + interior rain panes, lamp emitters; clips from the FH6_RIG previews (doors + struts, hood, wiper, needles) + the pack Chiron's wing clips; per-car network.netd (CarAeroNetworkBespoke_9544 two modes, CarGaugesNetworkBespoke_9544 with a throttle needle); validate_output passed -> BUG_Trbillon_24.v2: v2: track 2.068 / 2.047, plain cabin glass, calliper paint instances, brake light (69) back, plate lamp removed, plates baked into the models, seat + hand dials -> BUG_Trbillon_24.v3: v3: donor wheel entries left alone, hubs / brakes / wheel locators on the model wheel centres -> BUG_Trbillon_24.v4: v4: Valkyrie rig convention - hub / spindle at the wheel outer face, wheel entry at the donor offset -> BUG_Trbillon_24.v5: v5: AO boxes inside the bumper, licence plate only, native carbon, grille normal maps, driver dials -> BUG_Trbillon_24.v6: v6: roof_accent + steering piece in Body Paint Group 3, brakes in the stock convention, carbon tiling 94, yoke, camera / seat dials, gauge glass dropped, mesh_507 inner barrel -> BUG_Trbillon_24.v7: v7: carbon tiling 60, player +3 cm, hands down 4 cm / apart 5 cm, gauge parts fully rough, gauge glass back -> BUG_Trbillon_24.v8: v8: gauge cover glass dropped again, hands apart another 5 cm -> BUG_Trbillon_24.v9: v9: ReclineAmount -0.4 -> BUG_Trbillon_24.v10: v10: hands forward 1.2 cm, apart 2 cm; audio pair = the user's -> BUG_Trbillon_24.v11: v11: hands apart 0.75 cm; seat cameras 3 cm left, 4 cm up, 5 cm forward -> BUG_Trbillon_24.v12: v12: interior models without the windshield-reflection draw group; donor wiper fan textures dropped (gradient only) -> BUG_Trbillon_24.v13: v13: the artist's inner windshield pane (mesh_1237) is the interior rain pane; no reflective clear-glass copy -> BUG_Trbillon_24.v14: v14: three stray pieces (1 triangle of mesh_1216, 2 pieces of mesh_1221) merged into the wiper arm -> BUG_Trbillon_24.v15: v15 texture fix: model normal maps (16) + roughness/metal maps on every artist clone, Roughness_Shift 0 / Normal_Intensity 1, renamed + split scene, icon alpha decals, gauge glass back on the FH6 stock gls_clear -> BUG_Trbillon_24.v16: v16: '_interior_' name tag = interior treatment (door interiors in their own models on the donor doorCard entry, white vertex colours, no dirt/damage flags); gauge glass back at the gauges -> BUG_Trbillon_24.v17: v17 EXPERIMENT A: draw_groups 5 on taillights_a, wing_a and the body model holding mesh_1216 (test whether the lamps stop reflecting in the panels) -> BUG_Trbillon_24.v18: v18 EXPERIMENT B: carbon = the Valkyrie exterior carbon instance (bumperR_a carbonFiber_custom); experiment A removed -> BUG_Trbillon_24.v19: v19: experiment B removed (carbon back to the tuned engine-bay clone); gauge glass carbin entry = stock (assembly Gauges, lod 3) -> BUG_Trbillon_24.v20: v20: gauge glass dropped again (user: it was better without it) -> BUG_Trbillon_24.v21: v21: aero mode B = static DEPLOYED (wing_open held, air brake >= 100 mph braking kept); otherwise = v20 (texture fix, interior name-tag rule, no gauge glass) -> BUG_Trbillon_24.v22: v22: body_exterior_hood_stripAccent in Body Paint Group 3 (Body_TertiaryColor); otherwise = v21 -> BUG_Trbillon_24.v23: v23: paddle pieces from mesh_1215 added to the paddle shifters (user)"
       },
-      "status": "BUG_Trbillon_24.v21 INSTALLED 2026-11-17 (test pending)",
+      "status": "BUG_Trbillon_24.v23 INSTALLED 2026-11-20 (test pending)",
       "build_history": [
         "20429a5e8418fb2751dbd0b53a5c87b4",
         "8d834a961349e727654409d6e24aba52",
@@ -1882,7 +1902,96 @@
         "d6c26ee83c073a8969590f8b4f1f796c",
         "dfd1a130473ed59de244a8fbd25ca75f",
         "64896a369714a3dad7868a7185d9f9d9",
-        "1a55b0e118cc5d3a75c1fdcb32ee854b"
+        "1a55b0e118cc5d3a75c1fdcb32ee854b",
+        "2c8c7703d1b12622fa037b908bf35522",
+        "01438c20a50ccc7af0f3b8dfcf5562ff"
+      ]
+    },
+    {
+      "id": 9545,
+      "media": "POR_KamiParticle_95",
+      "name": "1995 Porsche 911 Turbo \"God Particle\"",
+      "source": "custom model (1995 Porsche Turbo, Blender scene Asset\\Porsche Turbo Fukkalyang.blend) + the FM '95 GT2 interior, exported by scripts/export_godparticle.py on the stock POR_00_CaymanWTA_05 zip donor; rows = stock LOT_00_ExigeWTA_18 clone + scripts/godparticle_rows.py (own engine 9602 URBN 9.1 2F16, 1995 hp, plates 5199 / 9195 hp; aero 3000..11000 lb 45:55; tyres = the model's sizes; Forza Edition)",
+      "files": [
+        "mediapc/Cars/POR_KamiParticle_95.zip",
+        "mediapc/Audio/ModularCars/POR_KamiParticle_95-Engine.xml",
+        "mediapc/Audio/ModularCars/POR_KamiParticle_95-Model.xml",
+        "mediapc/Audio/EngineSynth/ES_F16_Eng.zip",
+        "mediapc/Audio/EngineSynth/ES_F16_Eng.xml",
+        "Patches/POR_KamiParticle_95.sql"
+      ],
+      "make": {
+        "id": 39,
+        "code": "POR",
+        "name": "Porsche"
+      },
+      "manifest_entries": [
+        "game:/media/cars/por_kamiparticle_95.zip",
+        "game:/media/audio/enginesynth/es_f16_eng.zip"
+      ],
+      "anim_config_lines": [
+        "SkeletonDictionary, game:/media/cars/por_kamiparticle_95/Scene/animations/Mojo/skeleton.skeld",
+        "ClipDictionary, game:/media/cars/por_kamiparticle_95/Scene/animations/Mojo/clip/carclips_9545.clipd"
+      ],
+      "thumbnail": "NONE yet - user takes it from the game's cache after the first garage save",
+      "build": {
+        "zip": "POR_KamiParticle_95.v8",
+        "md5": "3942ab7b7ce342cfacf7193e66b2c801",
+        "pipeline": "scripts/export_godparticle.py: Blender dump (57 entries, 284k tris) -> 46 models on the Cayman WTA skeleton (+12 GT2 interior bones); flat model materials on textured-plastic clones with their own roughness / metal, Body base livery (the mesh_0 graphic) + Wing paint, FH6 window / windshield glass + 5 interior rain panes, lamp emitters, the GT2 interior on its own FH6 material instances + UV sets, GT2 cameras / IK / gauge clips, Rotiform WGR-M rim, Exige WTA brakes; validate_output passed -> POR_KamiParticle_95.v2: v2: model meshes two-sided (user), mesh_1 trimmed in the scene -> POR_KamiParticle_95.v3: v3: every model on the flat AO (the donor's baked AO maps were the dark overlay) -> POR_KamiParticle_95.v4: v4: GT2 interior winding flipped back (user: interior inside-out) -> POR_KamiParticle_95.v5: v5: seat cameras 5 cm forward (user) -> POR_KamiParticle_95.v6: v6: seat cameras another 5 cm forward, 3 cm down (user) -> POR_KamiParticle_95.v7: v7: seat cameras right 3 cm, forward 3 cm, down 1 cm (user) -> POR_KamiParticle_95.v8: v8: rear window split + normals fix, stick (paddle bones neutralised), seat anchor fwd 1.5 / down 7 cm, cameras +6.5 cm fwd, pillartrim trim (user)"
+      },
+      "status": "POR_KamiParticle_95.v8 INSTALLED 2026-11-20 (test pending)",
+      "build_history": [
+        "e4173d137c0813aed2ab9196b4892be8",
+        "f8635d42ad7bda286044fae8ae8ede97",
+        "1ae72fe396061863e978dedfee63b432",
+        "eb96b6cd277346147cde1d11b6b7774e",
+        "de7dc149ec25c0148ba57ca2a54a058b",
+        "c6190dd570536b4bea835ac1caddc59d",
+        "d79c1f67ad8bc5f0326e4b2d08725caa"
+      ]
+    },
+    {
+      "id": 9546,
+      "media": "BUG_BolideLanzante_24",
+      "name": "2024 Bugatti Bolide",
+      "source": "custom model (Bugatti Bolide, Blender scene Asset/Bolide no Kit/Bolide.blend) exported by scripts/export_bolide.py on the stock AST_ValkyrieAMRPro_22 animation / sidecar donor; rows = stock AST_ValkyrieAMRPro_22 clone + scripts/bolide_rows.py (own engine 9020 = the pack Chiron W16 with the production curve 1600 PS / 1600 N.m, the pack Chiron AWD drivetrain + RWD conversion, AMR Pro aero rows with a +-300 / +-600 lb tuning range, 1600 kg 42/58, tyres 340 / 400 on 18 in)",
+      "files": [
+        "mediapc/Cars/BUG_BolideLanzante_24.zip",
+        "mediapc/Audio/ModularCars/BUG_BolideLanzante_24-Engine.xml (the pack Chiron sound pair, spec: Chiron)",
+        "mediapc/Audio/ModularCars/BUG_BolideLanzante_24-Model.xml (the pack Chiron sound pair, spec: Chiron)",
+        "Patches/BUG_BolideLanzante_24.sql",
+        "mediapc/Stripped/RC0/Thumbnail_9546_Big.swatchbin"
+      ],
+      "make": {
+        "id": 58,
+        "code": "BUG",
+        "name": "Bugatti"
+      },
+      "manifest_entries": [
+        "game:/media/cars/bug_bolidelanzante_24.zip"
+      ],
+      "anim_config_lines": [
+        "SkeletonDictionary, game:/media/cars/bug_bolidelanzante_24/Scene/animations/Mojo/skeleton.skeld",
+        "ClipDictionary, game:/media/cars/bug_bolidelanzante_24/Scene/animations/Mojo/clip/carclips_9546.clipd"
+      ],
+      "thumbnail": "mediapc/Stripped/RC0/Thumbnail_9546_Big.swatchbin (the user's Autoshow render d3295686, 2026-11-21 18:01, BC7 mode 6 + stock header)",
+      "build": {
+        "zip": "BUG_BolideLanzante_24.v11",
+        "md5": "9f89b6ca28d4fcf593962b70168f83f6",
+        "pipeline": "scripts/export_bolide.py: Blender dump (91 objects) -> 24 body models + the pack Chiron library brakes at 0.84 + own rims on the AMR Pro skeleton (98 bones, 28 new suspension bones); artist textures on textured-plastic clones, paint groups on carPaint / carbon clones, native glass + interior rain panes, lamp emitters; clips: doors, wiper, own suspension x4 + steering x2; validate_output passed -> BUG_BolideLanzante_24.v2: v2: donor wheel convention, textured rim barrel, stock black plastics, matte belts, driver dials -> BUG_BolideLanzante_24.v3: v3: rim quantisation box = real extent (lip ring was clamped) -> BUG_BolideLanzante_24.v4: v4: rim outboard of the library tyre sidewall -> BUG_BolideLanzante_24.v5: v5: aero disc faces reversed -> BUG_BolideLanzante_24.v6: v6: driver / camera dials -> BUG_BolideLanzante_24.v7: v7: wheel slots on the artist texture -> BUG_BolideLanzante_24.v8: v8: group 2 tagged, group 3 = seatL harness1, body green = wheel green -> BUG_BolideLanzante_24.v9: strings: God Particle names restored in the pack tables -> BUG_BolideLanzante_24.v10: v9: feet anchors +8 cm, alpha-tested screws (stock screw_ch1), digital dash page -> BUG_BolideLanzante_24.v11: v10: feet anchors +10 cm total"
+      },
+      "status": "BUG_BolideLanzante_24.v11 INSTALLED 2026-11-21 (test pending)",
+      "build_history": [
+        "a9ec8512cc53b8d48233a63b21a47b21",
+        "ae5bc3de4f0382b623ed39d528c788c0",
+        "f8bacb95be70f0d31b1638f00d16059d",
+        "439b551729b36289f62d6d75bbb03d9c",
+        "231ac973454796c1439aa8a7fb08e56c",
+        "75990fc9a18136aa237ed9ce0ce6bc24",
+        "333a8fcdffb6577bda39458c13b50a49",
+        "2865aa6f626cef5b0467d51a936f4183",
+        "2865aa6f626cef5b0467d51a936f4183",
+        "70f73bc0a838c5038ae2d7787a3149b8"
       ]
     }
   ],
