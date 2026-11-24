@@ -507,7 +507,7 @@
     {
       "order": 51,
       "file": "BUG_BolideLanzante_24.sql",
-      "description": "2024 Bugatti Bolide (custom model on the Valkyrie AMR Pro rig; own engine 9020 8.0L W16 1600 PS, Chiron drivetrain AWD + RWD conversion, AMR Pro rows, $0 car-local rows)",
+      "description": "2020 Bugatti Bolide Concept (custom model on the Valkyrie AMR Pro rig; own engine 9020 8.0L W16 1600 PS, Chiron drivetrain AWD + RWD conversion, AMR Pro rows, $0 car-local rows)",
       "adds": [
         "car 9546",
         "engine 9020"
@@ -1953,7 +1953,7 @@
     {
       "id": 9546,
       "media": "BUG_BolideLanzante_24",
-      "name": "2024 Bugatti Bolide",
+      "name": "2020 Bugatti Bolide Concept",
       "source": "custom model (Bugatti Bolide, Blender scene Asset/Bolide no Kit/Bolide.blend) exported by scripts/export_bolide.py on the stock AST_ValkyrieAMRPro_22 animation / sidecar donor; rows = stock AST_ValkyrieAMRPro_22 clone + scripts/bolide_rows.py (own engine 9020 = the pack Chiron W16 with the production curve 1600 PS / 1600 N.m, the pack Chiron AWD drivetrain + RWD conversion, AMR Pro aero rows with a +-300 / +-600 lb tuning range, 1600 kg 42/58, tyres 340 / 400 on 18 in)",
       "files": [
         "mediapc/Cars/BUG_BolideLanzante_24.zip",
@@ -1976,11 +1976,11 @@
       ],
       "thumbnail": "mediapc/Stripped/RC0/Thumbnail_9546_Big.swatchbin (the user's Autoshow render d3295686, 2026-11-21 18:01, BC7 mode 6 + stock header)",
       "build": {
-        "zip": "BUG_BolideLanzante_24.v11",
+        "zip": "BUG_BolideLanzante_24.v12",
         "md5": "9f89b6ca28d4fcf593962b70168f83f6",
-        "pipeline": "scripts/export_bolide.py: Blender dump (91 objects) -> 24 body models + the pack Chiron library brakes at 0.84 + own rims on the AMR Pro skeleton (98 bones, 28 new suspension bones); artist textures on textured-plastic clones, paint groups on carPaint / carbon clones, native glass + interior rain panes, lamp emitters; clips: doors, wiper, own suspension x4 + steering x2; validate_output passed -> BUG_BolideLanzante_24.v2: v2: donor wheel convention, textured rim barrel, stock black plastics, matte belts, driver dials -> BUG_BolideLanzante_24.v3: v3: rim quantisation box = real extent (lip ring was clamped) -> BUG_BolideLanzante_24.v4: v4: rim outboard of the library tyre sidewall -> BUG_BolideLanzante_24.v5: v5: aero disc faces reversed -> BUG_BolideLanzante_24.v6: v6: driver / camera dials -> BUG_BolideLanzante_24.v7: v7: wheel slots on the artist texture -> BUG_BolideLanzante_24.v8: v8: group 2 tagged, group 3 = seatL harness1, body green = wheel green -> BUG_BolideLanzante_24.v9: strings: God Particle names restored in the pack tables -> BUG_BolideLanzante_24.v10: v9: feet anchors +8 cm, alpha-tested screws (stock screw_ch1), digital dash page -> BUG_BolideLanzante_24.v11: v10: feet anchors +10 cm total"
+        "pipeline": "scripts/export_bolide.py: Blender dump (91 objects) -> 24 body models + the pack Chiron library brakes at 0.84 + own rims on the AMR Pro skeleton (98 bones, 28 new suspension bones); artist textures on textured-plastic clones, paint groups on carPaint / carbon clones, native glass + interior rain panes, lamp emitters; clips: doors, wiper, own suspension x4 + steering x2; validate_output passed -> BUG_BolideLanzante_24.v2: v2: donor wheel convention, textured rim barrel, stock black plastics, matte belts, driver dials -> BUG_BolideLanzante_24.v3: v3: rim quantisation box = real extent (lip ring was clamped) -> BUG_BolideLanzante_24.v4: v4: rim outboard of the library tyre sidewall -> BUG_BolideLanzante_24.v5: v5: aero disc faces reversed -> BUG_BolideLanzante_24.v6: v6: driver / camera dials -> BUG_BolideLanzante_24.v7: v7: wheel slots on the artist texture -> BUG_BolideLanzante_24.v8: v8: group 2 tagged, group 3 = seatL harness1, body green = wheel green -> BUG_BolideLanzante_24.v9: strings: God Particle names restored in the pack tables -> BUG_BolideLanzante_24.v10: v9: feet anchors +8 cm, alpha-tested screws (stock screw_ch1), digital dash page -> BUG_BolideLanzante_24.v11: v10: feet anchors +10 cm total -> BUG_BolideLanzante_24.v12: name/year: 2020 Bolide Concept (strings + DB only, same zip)"
       },
-      "status": "BUG_BolideLanzante_24.v11 INSTALLED 2026-11-21 (test pending)",
+      "status": "BUG_BolideLanzante_24.v12 INSTALLED 2026-11-22 (test pending)",
       "build_history": [
         "a9ec8512cc53b8d48233a63b21a47b21",
         "ae5bc3de4f0382b623ed39d528c788c0",
@@ -1991,7 +1991,8 @@
         "333a8fcdffb6577bda39458c13b50a49",
         "2865aa6f626cef5b0467d51a936f4183",
         "2865aa6f626cef5b0467d51a936f4183",
-        "70f73bc0a838c5038ae2d7787a3149b8"
+        "70f73bc0a838c5038ae2d7787a3149b8",
+        "9f89b6ca28d4fcf593962b70168f83f6"
       ]
     }
   ],

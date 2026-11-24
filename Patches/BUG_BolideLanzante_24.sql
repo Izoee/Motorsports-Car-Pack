@@ -1,5 +1,5 @@
 -- ============================================================================================
--- BUG_BolideLanzante_24 (FH6 car 9546): ONE patch per car. Bolide: custom model (Bugatti Bolide); rows = stock AST_ValkyrieAMRPro_22 (3631) clone; engine = own 9020 8.0L W16 (pack Chiron 9003 clone with its
+-- BUG_BolideLanzante_24 (FH6 car 9546): ONE patch per car. Bolide Concept: custom model (Bugatti Bolide); rows = stock AST_ValkyrieAMRPro_22 (3631) clone; engine = own 9020 8.0L W16 (pack Chiron 9003 clone with its
 -- ladder, production curve 1600 PS at 7000 / 1600 N.m from 2250, redline 7300 / curve end 7600); drivetrain = the pack Chiron's AWD + RWD conversion; suspension / brakes =
 -- the AMR Pro's; aero = AMR Pro rows with +-300 lb front / +-600 lb rear tuning range; weight 1600 kg, 42 pct front; tyres 340 / 400 on 18 in.
 -- Sections: 1 donor clone + identity; 2 geometry / wheel row; 3 engine; 4 aero; 5 car-local prices = 0. gen_bolide.py (derived by make_gen_bolide.py, 2026-11-21; rows: bolide_rows.py).
@@ -146,7 +146,7 @@ INSERT INTO [List_UpgradeDrivetrain] ([Id], [Ordinal], [DrivetrainID], [Powertra
 INSERT INTO [List_UpgradeDrivetrain] ([Id], [Ordinal], [DrivetrainID], [PowertrainId], [MassDiff], [WeightDistDiff], [Level], [ManufacturerId], [Price], [IsStock], [releaseOrder]) VALUES (9546001, 9546, 95461, 2, -69.825, -0.02, 1, 492, 0, 0, 0);
 
 -- identity (minted string ids)
-UPDATE [Data_Car] SET [DisplayName]='_&4847093598132309048', [ModelShort]='_&4847093599099534156', [Year]=2024, [MakeID]=58, [CountryID]=2, [MakeName]='_&8687362392245567648', [EnginePlacementID]=2, [EngineConfigID]=2, [CylinderID]=7, [AspirationTypeId]=3, [Displacement]=7993, [PowertrainID]=5, [DriveTypeID]=3, [NumGears]=7, [FrontTireWidthMM]=340, [FrontTireAspect]=36, [FrontWheelDiameterIN]=18, [RearTireWidthMM]=400, [RearTireAspect]=31, [RearWheelDiameterIN]=18, [WeightDistribution]=0.42, [FrontStockRideHeight]=0.052, [RearStockRideHeight]=0.077 WHERE [Id]=9546;
+UPDATE [Data_Car] SET [DisplayName]='_&4847093598132309048', [ModelShort]='_&4847093599099534156', [Year]=2020, [MakeID]=58, [CountryID]=2, [MakeName]='_&8687362392245567648', [EnginePlacementID]=2, [EngineConfigID]=2, [CylinderID]=7, [AspirationTypeId]=3, [Displacement]=7993, [PowertrainID]=5, [DriveTypeID]=3, [NumGears]=7, [FrontTireWidthMM]=340, [FrontTireAspect]=36, [FrontWheelDiameterIN]=18, [RearTireWidthMM]=400, [RearTireAspect]=31, [RearWheelDiameterIN]=18, [WeightDistribution]=0.42, [FrontStockRideHeight]=0.052, [RearStockRideHeight]=0.077 WHERE [Id]=9546;
 
 -- ---------- 2. geometry / wheel row ----------
 UPDATE [Data_Car] SET [CurbWeight]=16.0 WHERE [Id]=9546;   -- 1600 kg (spec)
