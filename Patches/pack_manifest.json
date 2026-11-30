@@ -1946,8 +1946,7 @@
         "name": "Porsche"
       },
       "manifest_entries": [
-        "game:/media/cars/por_kamiparticle_95.zip",
-        "game:/media/audio/enginesynth/es_f16_eng.zip"
+        "game:/media/cars/por_kamiparticle_95.zip"
       ],
       "anim_config_lines": [
         "SkeletonDictionary, game:/media/cars/por_kamiparticle_95/Scene/animations/Mojo/skeleton.skeld",
