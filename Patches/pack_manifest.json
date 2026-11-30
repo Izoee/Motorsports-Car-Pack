@@ -513,6 +513,26 @@
         "engine 9020"
       ],
       "requires": []
+    },
+    {
+      "order": 52,
+      "file": "HON_00_Indy_25.sql",
+      "description": "2025 Honda #00 IndyCar (FM body on the Huayra R container, Exige-recipe rows, FM 2.2L V6-TT + 6-speed, Exige-recipe aero factors x1.08/x1.36, stock wing/splitter rows = Exige verbatim, race tyre tree, $0 car-local rows)",
+      "adds": [
+        "car 9547"
+      ],
+      "requires": []
+    },
+    {
+      "order": 53,
+      "file": "BUG_WMistral_24.sql",
+      "description": "2024 Bugatti W16 Mistral (custom model on the Valkyrie rig; own engine 9021 = Chiron W16, FH5 Divo rows, $0 car-local rows, custom paint-group names)",
+      "adds": [
+        "car 9548",
+        "engine 9021",
+        "PaintableGroupNames ordinal 9548"
+      ],
+      "requires": []
     }
   ],
   "cars": [
@@ -1993,6 +2013,71 @@
         "2865aa6f626cef5b0467d51a936f4183",
         "70f73bc0a838c5038ae2d7787a3149b8",
         "9f89b6ca28d4fcf593962b70168f83f6"
+      ]
+    },
+    {
+      "id": 9547,
+      "media": "HON_00_Indy_25",
+      "name": "#00 Honda IndyCar",
+      "source": "2025 Honda #00 IndyCar from Forza Motorsport (hon_00_indy_25, FM id 4208); body donor PAG_HuayraR_22, DB rows LOT_00_ExigeWTA_18 (Exige recipe), ref engine 9012 (ATS-V.R 3.6 V6-TT) - the Chevrolet IndyCar's recipe (9532)",
+      "files": [
+        "mediapc/Cars/HON_00_Indy_25.zip",
+        "mediapc/Stripped/RC0/Thumbnail_9547_Big.swatchbin",
+        "mediapc/Audio/ModularCars/HON_00_Indy_25-Engine.xml (PLACEHOLDER: the pack GT3 R pair from gen_fm_car.py, as the Chevrolet IndyCar had before the user authored its own)",
+        "mediapc/Audio/ModularCars/HON_00_Indy_25-Model.xml (PLACEHOLDER: the pack GT3 R pair from gen_fm_car.py, as the Chevrolet IndyCar had before the user authored its own)"
+      ],
+      "manifest_entries": [
+        "game:/media/cars/hon_00_indy_25.zip"
+      ],
+      "anim_config_lines": [
+        "SkeletonDictionary, game:/media/cars/hon_00_indy_25/Scene/animations/Mojo/skeleton.skeld",
+        "ClipDictionary, game:/media/cars/hon_00_indy_25/Scene/animations/Mojo/clip/carclips_9547.clipd"
+      ],
+      "build": {
+        "zip": "HON_00_Indy_25.v6",
+        "md5": "d55423bd21e3d38708a65492d5292553",
+        "pipeline": "convert_car.py (FM, hon_00_indy_25 -> PAG_HuayraR_22) -> scripts/hon00_post.py (= fm_post_pipeline.py zip part): rename --ordinal 9547 -> fix_fm_post -> CH_1 placeholder repoint (0 models) -> unbound CH_1-default slots bound neutral (0) -> yoke rig (SteeringFamily 9, medians) -> v2..v6 = the Chevrolet IndyCar's five dial rounds replayed with the same commands (scripts/hon00_set_anchors.py, hon00_dial.py; same Dallara tub: the v1 rig values of the two cars were identical, and the v6 values are identical to the Chevrolet's pack zip): foot anchors clutch (-0.060, 0.378, 1.025) / gas (0.052, 0.378, 1.025) / brake (-0.034, 0.358, 0.997), steering_pivot_offset / steering_ik_scale / anchor_butt as the Chevrolet, seat camera (0.0383, 0.6324, 0.3412); validate_output passed on every version"
+      },
+      "status": "HON_00_Indy_25.v6 INSTALLED 2026-11-28 (test pending)"
+    },
+    {
+      "id": 9548,
+      "media": "BUG_WMistral_24",
+      "name": "2024 Bugatti W16 Mistral",
+      "source": "custom model (Bugatti W16 Mistral, Blender scene Asset/Mistral.blend) exported by scripts/export_mistral.py on the stock AST_Valkyrie_23 animation / sidecar donor; rows = the FH5 Bugatti Divo (fh6_new_car_from_fh5.py) + scripts/mistral_rows.py (own engine 9021 = the pack Chiron W16 clone, the Divo drivetrain ladder car-local, Divo aero + roadster body drag x1.306, geometry from our model, custom paint-group names)",
+      "files": [
+        "mediapc/Cars/BUG_WMistral_24.zip",
+        "mediapc/Audio/ModularCars/BUG_WMistral_24-Engine.xml (the pack Chiron sound pair, spec: Chiron)",
+        "mediapc/Audio/ModularCars/BUG_WMistral_24-Model.xml (the pack Chiron sound pair, spec: Chiron)",
+        "Patches/BUG_WMistral_24.sql"
+      ],
+      "make": {
+        "id": 58,
+        "code": "BUG",
+        "name": "Bugatti"
+      },
+      "manifest_entries": [
+        "game:/media/cars/bug_wmistral_24.zip"
+      ],
+      "anim_config_lines": [
+        "SkeletonDictionary, game:/media/cars/bug_wmistral_24/Scene/animations/Mojo/skeleton.skeld",
+        "ClipDictionary, game:/media/cars/bug_wmistral_24/Scene/animations/Mojo/clip/carclips_9548.clipd",
+        "NetworkDictionary, game:/media/cars/bug_wmistral_24/Scene/animations/Mojo/network.netd"
+      ],
+      "thumbnail": "NONE yet - user takes it from the game's cache after the first garage save",
+      "build": {
+        "zip": "BUG_WMistral_24.v7",
+        "md5": "7ab53cb28699a28b59386cb9ba69eedd",
+        "pipeline": "scripts/export_mistral.py: Blender dump (169 meshes incl. the FM Chiron wing mechanism split per bone) -> 30 models + the pack Chiron library brakes + own rims on the Valkyrie skeleton (6 new bones); native-material porter (stock template instances per the user remap), 11 body groups + Mirror / Wing, back skins on blackhole, native glass + interior rain panes, lamp emitters 15 / 17 / 32 / 69 / 1; clips doors, two wipers + own gradient, wing x8 + bespoke aero network; validate_output passed -> BUG_WMistral_24.v2: v2: yellow leather template with tint multiplier, hands back 12 cm, custom paint-group names removed, tyres 285/40 R20 + 355/35 R21 -> BUG_WMistral_24.v3: v3: yellow leather multiplier 63.3 (1 / sheet mean), centre-console carbon normals recomputed, hands forward 1.5 cm -> BUG_WMistral_24.v4: v4: seamless minimum-stretch carbon UV on the dash top (centerConsole_blackMatte), spacer upgrades removed -> BUG_WMistral_24.v5: v5: dash-top carbon each half its own unwrap (right half no longer mirror-copied), hands forward 1 cm -> BUG_WMistral_24.v6: v6: paint body + doors normals rebuilt (source hard edges + split >= 90 deg, face-area weighted); aero + roll cage upgrades removed -> BUG_WMistral_24.v7: v7: front logo split (artist Badge_D), steering-wheel EB in aluminium (wing logo copy, Body3)"
+      },
+      "status": "BUG_WMistral_24.v7 INSTALLED 2026-11-30 (test pending)",
+      "build_history": [
+        "92b2c380c6fc22b34cb8d59fe576984e",
+        "6faaf33bbac42fe096404c79b51c4e0b",
+        "ba689cf2e0b739e993e21ab3d222d635",
+        "e66d72765af5229c29c712122dfd1c34",
+        "54c414f8cb94382efb3307e635694a17",
+        "de43b54205b49fbf5786ca8104e96574"
       ]
     }
   ],
