@@ -282,3 +282,8 @@ INSERT INTO [List_UpgradeRimSizeRear] ([Id], [Ordinal], [Level], [IsStock], [Rea
 INSERT INTO [List_UpgradeRimSizeRear] ([Id], [Ordinal], [Level], [IsStock], [RearWheelDiameter], [Price], [MassDiff], [DragScale], [WindInstabilityScale], [RequiresGraphics]) VALUES (9545004, 9545, 4, 0, 22, 0, 5.44, 1.0, 1.0, 0);
 INSERT INTO [List_UpgradeRimSizeRear] ([Id], [Ordinal], [Level], [IsStock], [RearWheelDiameter], [Price], [MassDiff], [DragScale], [WindInstabilityScale], [RequiresGraphics]) VALUES (9545005, 9545, 5, 0, 23, 0, 6.8, 1.0, 1.0, 0);
 INSERT INTO [List_UpgradeRimSizeRear] ([Id], [Ordinal], [Level], [IsStock], [RearWheelDiameter], [Price], [MassDiff], [DragScale], [WindInstabilityScale], [RequiresGraphics]) VALUES (9545006, 9545, 6, 0, 24, 0, 8.16, 1.0, 1.0, 0);
+-- ============================================================================================
+-- 2026-11-30 (USER: "remove the intake upgrade"): the race intake added 2026-11-18 (9602001) is removed and the stock intake (9602000) goes back
+-- to level 3, its cloned level before 2026-11-18 (every other stock part of engine 9602 sits at level 3). Same Id, so a saved car keeps its stock part.
+DELETE FROM [List_UpgradeEngineIntake] WHERE [Id]=9602001;
+UPDATE [List_UpgradeEngineIntake] SET [Level]=3 WHERE [Id]=9602000;

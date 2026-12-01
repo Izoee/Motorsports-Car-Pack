@@ -1,20 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- F16 car sound. The whole engine-sim sound is in ONE set, ES_F16_Eng, on the Engine channel.
-     Exhaust and Intake are left empty on purpose so the sound is not doubled.
-     To layer a stock set back in, put its name in Stock/Street/Sport/Race on that channel,
-     e.g. Name="Intake" Stock="G_F6NM_European_Race_6_Int" ... -->
 <ModularCar>
   <GranularEngine>
     <Parameter Name="RPMScalar" Stock="0.95" Street="0.95" Sport="0.95" Race="0.95" />
     <Channel Name="Engine" Stock="ES_F16_Eng" Street="ES_F16_Eng" Sport="ES_F16_Eng" Race="ES_F16_Eng" />
-    <Channel Name="Exhaust" />
-    <Channel Name="Intake" />
+    <Channel Name="Exhaust" Stock="G_V10NM_European_Race_3_Exh" Street="G_V10NM_European_Race_3_Exh" Sport="G_V8NM_American_Race_3_Exh" Race="G_V8TTM_American_Supercar_1_Exh" />
+    <Channel Name="Intake" Stock="G_V10NM_European_Supercar_6_Exh" Street="G_V10NM_European_Supercar_6_Exh" Sport="G_V10NM_European_Supercar_6_Exh" Race="G_V10NM_European_Supercar_6_Exh" />
     <Channel Name="InternalL" />
     <Channel Name="InternalR" />
     <Channel Name="Turbo" Profile="RST_TBO_Big_SportMax" />
     <Channel Name="SuperCSC" Profile="Race" />
     <Channel Name="SuperDSC" Profile="Race" />
-    <Channel Name="Transmission" Profile="Race" />
+    <Channel Name="Transmission" Profile="Electric_Supercar" />
   </GranularEngine>
   <Properties>
     <Property Name="EngineBank" Value="GS_ModularCar" />

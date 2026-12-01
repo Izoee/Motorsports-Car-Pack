@@ -2260,6 +2260,14 @@
       "status": "v17 user-approved 2026-10-24 (tiling 1, normal 0.8, mask window 25..43, tint default white)"
     }
   ],
+  "sound_zips": [
+    {
+      "file": "mediapc/Audio/EngineSynth/ES_F16_Eng.zip",
+      "manifest_entry": "game:/media/audio/enginesynth/es_f16_eng.zip",
+      "car": "POR_KamiParticle_95",
+      "description": "The God Particle's engine-sim sound set ES_F16_Eng (its -Engine.xml Engine channel names it); registered in zipmanifest.xml under its own game path by the Manager (sound_zips, 2026-11-30). Was a second entry in the car's manifest_entries, which the Manager's car-zip check rejects."
+    }
+  ],
   "character_items": [
     {
       "asset": "Outfit_URBN_Race_Suit",
