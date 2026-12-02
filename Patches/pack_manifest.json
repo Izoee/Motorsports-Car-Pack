@@ -533,6 +533,17 @@
         "PaintableGroupNames ordinal 9548"
       ],
       "requires": []
+    },
+    {
+      "order": 54,
+      "file": "F1_MercedesAMG_W11_20.sql",
+      "description": "2020 Mercedes-AMG F1 W11 EQ Performance (custom model on the Valkyrie AMR Pro rig; own engine 9603 1.6L V6-T Hybrid 1022 hp, Exige WTA rows, new make 302 F1, $0 car-local rows)",
+      "adds": [
+        "car 9549",
+        "engine 9603",
+        "make 302 F1"
+      ],
+      "requires": []
     }
   ],
   "cars": [
@@ -2077,6 +2088,48 @@
         "e66d72765af5229c29c712122dfd1c34",
         "54c414f8cb94382efb3307e635694a17",
         "de43b54205b49fbf5786ca8104e96574"
+      ]
+    },
+    {
+      "id": 9549,
+      "media": "F1_MercedesAMG_W11_20",
+      "name": "2020 Mercedes-AMG F1 W11 EQ Performance",
+      "source": "custom model (2020 Mercedes-AMG F1 W11, Blender scene Asset/F1_Mercedes_W11_20.blend) exported by scripts/export_w11.py on the stock AST_ValkyrieAMRPro_22 animation / sidecar donor (same-length media name); rows = stock LOT_00_ExigeWTA_18 clone + scripts/w11_rows.py (own engine 9603 = AMG One 3780 clone with the W11 curve, 8-speed, 746 kg 46 pct, 305/405 R13, aero calibrated to F1 facts); new make 302 F1 (Commons F1.svg); spec notes/BUILD_SPEC.md",
+      "files": [
+        "mediapc/Cars/F1_MercedesAMG_W11_20.zip",
+        "mediapc/Audio/ModularCars/F1_MercedesAMG_W11_20-Engine.xml (the AMG One pair: -Engine = the user's mediapc override, -Model = stock; user: the mediapc AMG One sound)",
+        "mediapc/Audio/ModularCars/F1_MercedesAMG_W11_20-Model.xml (the AMG One pair: -Engine = the user's mediapc override, -Model = stock; user: the mediapc AMG One sound)",
+        "mediapc/Stripped/RC0/Manu_Logo_F1.swatchbin (Commons F1.svg, user-approved; RGBA8, build_make_logo_w11.py)",
+        "mediapc/Stripped/RC0/L_Manu_Logo_F1.swatchbin (Commons F1.svg, user-approved; RGBA8, build_make_logo_w11.py)",
+        "Patches/F1_MercedesAMG_W11_20.sql",
+        "mediapc/Stripped/RC0/Thumbnail_9549_Big.swatchbin (the game's CacheThumbnails render ca7d53f8, 2026-12-01 19:45, make_thumb_w11.py BC7 670x376)"
+      ],
+      "make": {
+        "id": 302,
+        "code": "F1",
+        "name": "F1",
+        "strings": "IDS_DisplayName_302 / IDS_Profile_302 in List_CarMake (EN/GB)"
+      },
+      "manifest_entries": [
+        "game:/media/cars/f1_mercedesamg_w11_20.zip"
+      ],
+      "anim_config_lines": [
+        "SkeletonDictionary, game:/media/cars/f1_mercedesamg_w11_20/Scene/animations/Mojo/skeleton.skeld",
+        "ClipDictionary, game:/media/cars/f1_mercedesamg_w11_20/Scene/animations/Mojo/clip/carclips_9549.clipd"
+      ],
+      "thumbnail": "mediapc/Stripped/RC0/Thumbnail_9549_Big.swatchbin (the game's CacheThumbnails render ca7d53f8, 2026-12-01 19:45, make_thumb_w11.py BC7 670x376)",
+      "build": {
+        "zip": "F1_MercedesAMG_W11_20.v6",
+        "md5": "f8cb81a7f65efb32d7f47fbafb91f142",
+        "pipeline": "scripts/export_w11.py: Blender dump (54 objects) -> 16 body models + the 4 model discs as attached rotors + own front / rear rims on the AMR Pro skeleton (86 bones, 16 new suspension bones, rocker paddles R under L); artist textures on textured-plastic clones; FH6 window glass on the screen (+ rain pane); clips_w11.py suspension + steering; validate_output.py ALL CHECKS PASSED -> F1_MercedesAMG_W11_20.v2: v2: user feet anchors, driver centred / less recline / hands back 6 cm + together 2 cm; DB build_v2 single-turbo rows -> F1_MercedesAMG_W11_20.v3: v3: feet back 5 cm + right foot at the left foot's height, butt down 3 / forward 1 cm, hands back another 6 cm; DB build_v3 GameTorqueScale 1.9366; thumbnail -> F1_MercedesAMG_W11_20.v4: v4: seat cameras 10 cm down; drag x0.651 + final drive 4.3623 (8th 240 mph at redline) for +30 mph -> F1_MercedesAMG_W11_20.v5: v6: camera centred (DB CameraOverrides CamCockpitOffsetX 0) + 5 cm forward (seatCam _43) -> F1_MercedesAMG_W11_20.v6: v9: digidash page (digidash_w11.py, user layout mockup v2) + camera fwd +2 cm + hands together +2 cm"
+      },
+      "status": "F1_MercedesAMG_W11_20.v6 INSTALLED 2026-12-01 (test pending)",
+      "build_history": [
+        "c46a04b0faf779e0777cdbbb967cb4ff",
+        "fd97df9af51cf01f94d4d2271a076987",
+        "247162e7c2a44bbd34d15239115c1e56",
+        "1a19bf46baaacd95d9cfd21215d55345",
+        "88da9f7a52d764aa997e7535918f271f"
       ]
     }
   ],

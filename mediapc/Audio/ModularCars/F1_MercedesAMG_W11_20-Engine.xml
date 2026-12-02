@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModularCar>
+  <!-- RST-FH6-PROVENANCE | Original Audio Code by Revolusound Team | Author=MadCat | Pack=1.1 | FileID=b10603e6f084 | Manifest=REVOLUSOUND_PROVENANCE_MANIFEST.txt -->
+  <GranularEngine>
+    <Parameter Name="RPMScalar" Stock="1" Street="1" Sport="1" Race="1" />
+    <Channel Name="Engine" Stock="G_V6TM_UK_Race_1_Eng" Street="G_V6TM_UK_Race_1_Eng" Sport="G_V6TM_UK_Race_1_Eng" Race="G_V6TM_UK_Race_1_Eng" />
+    <Channel Name="Exhaust" Stock="G_V6TM_European_Race_1_Exh" Street="G_V6TM_European_Race_1_Exh" Sport="G_V6TM_European_Race_1_Exh" Race="G_V6TM_European_Race_1_Exh" />
+    <Channel Name="Intake" Stock="G_V6TM_European_Race_1_Int" Street="G_V6TM_European_Race_1_Int" Sport="G_V6TM_European_Race_1_Int" Race="G_V6TM_European_Race_1_Int" />
+    <Channel Name="InternalL" />
+    <Channel Name="InternalR" />
+    <Channel Name="Turbo" Profile="RST_TBO_I6V6_Race" />
+    <Channel Name="SuperCSC" Profile="Race" />
+    <Channel Name="SuperDSC" Profile="Race" />
+    <Channel Name="Transmission" Profile="Electric_HypercarALT" />
+  </GranularEngine>
+  <Properties>
+    <Property Name="EngineBank" Value="GS_ModularCar" />
+    <Property Name="Burbles" Value="ModernV6Race" />
+    <Property Name="Backfire" Value="RST_BF_UK_Modern_V6_Modern_S1" />
+    <Property Name="AntiLag" Value="RST_BF_UK_Modern_V6_Modern_S1" />
+    <Property Name="TurboBOV" Value="RST_BOV_Euro_I6_Psht" />
+    <Property Name="CentrifugalBOV" Value="Race" />
+    <Property Name="ThrottleBody" Value="ThrottleBody_Modern" />
+    <Property Name="Limiter" Value="Limiter_Modern" />
+    <Property Name="GearCrack" Value="Race" />
+  </Properties>
+</ModularCar>
+
+
