@@ -2097,8 +2097,8 @@
       "source": "custom model (2020 Mercedes-AMG F1 W11, Blender scene Asset/F1_Mercedes_W11_20.blend) exported by scripts/export_w11.py on the stock AST_ValkyrieAMRPro_22 animation / sidecar donor (same-length media name); rows = stock LOT_00_ExigeWTA_18 clone + scripts/w11_rows.py (own engine 9603 = AMG One 3780 clone with the W11 curve, 8-speed, 746 kg 46 pct, 305/405 R13, aero calibrated to F1 facts); new make 302 F1 (Commons F1.svg); spec notes/BUILD_SPEC.md",
       "files": [
         "mediapc/Cars/F1_MercedesAMG_W11_20.zip",
-        "mediapc/Audio/ModularCars/F1_MercedesAMG_W11_20-Engine.xml (the AMG One pair: -Engine = the user's mediapc override, -Model = stock; user: the mediapc AMG One sound)",
-        "mediapc/Audio/ModularCars/F1_MercedesAMG_W11_20-Model.xml (the AMG One pair: -Engine = the user's mediapc override, -Model = stock; user: the mediapc AMG One sound)",
+        "mediapc/Audio/ModularCars/F1_MercedesAMG_W11_20-Engine.xml (USER-edited 2026-12-01 in the game, synced 2026-12-02: started from the AMG One pair; Intake -> G_V6NC_European_Sport_1_Exh, CockpitFiltering 0)",
+        "mediapc/Audio/ModularCars/F1_MercedesAMG_W11_20-Model.xml (USER-edited 2026-12-01 in the game, synced 2026-12-02: started from the AMG One pair; Intake -> G_V6NC_European_Sport_1_Exh, CockpitFiltering 0)",
         "mediapc/Stripped/RC0/Manu_Logo_F1.swatchbin (Commons F1.svg, user-approved; RGBA8, build_make_logo_w11.py)",
         "mediapc/Stripped/RC0/L_Manu_Logo_F1.swatchbin (Commons F1.svg, user-approved; RGBA8, build_make_logo_w11.py)",
         "Patches/F1_MercedesAMG_W11_20.sql",
