@@ -544,6 +544,17 @@
         "make 302 F1"
       ],
       "requires": []
+    },
+    {
+      "order": 55,
+      "file": "F1_RedBullRB19MVSP_23.sql",
+      "description": "2023 Red Bull RB19 (custom model on the Valkyrie AMR Pro rig; own engine 9604 1.6L V6-T Hybrid 1061 hp, Exige WTA rows, make 302 F1 INSERT OR IGNORE, $0 car-local rows)",
+      "adds": [
+        "car 9550",
+        "engine 9604",
+        "make 302 F1 (INSERT OR IGNORE; made by the W11)"
+      ],
+      "requires": []
     }
   ],
   "cars": [
@@ -2119,17 +2130,54 @@
       ],
       "thumbnail": "mediapc/Stripped/RC0/Thumbnail_9549_Big.swatchbin (the game's CacheThumbnails render ca7d53f8, 2026-12-01 19:45, make_thumb_w11.py BC7 670x376)",
       "build": {
-        "zip": "F1_MercedesAMG_W11_20.v6",
-        "md5": "f8cb81a7f65efb32d7f47fbafb91f142",
-        "pipeline": "scripts/export_w11.py: Blender dump (54 objects) -> 16 body models + the 4 model discs as attached rotors + own front / rear rims on the AMR Pro skeleton (86 bones, 16 new suspension bones, rocker paddles R under L); artist textures on textured-plastic clones; FH6 window glass on the screen (+ rain pane); clips_w11.py suspension + steering; validate_output.py ALL CHECKS PASSED -> F1_MercedesAMG_W11_20.v2: v2: user feet anchors, driver centred / less recline / hands back 6 cm + together 2 cm; DB build_v2 single-turbo rows -> F1_MercedesAMG_W11_20.v3: v3: feet back 5 cm + right foot at the left foot's height, butt down 3 / forward 1 cm, hands back another 6 cm; DB build_v3 GameTorqueScale 1.9366; thumbnail -> F1_MercedesAMG_W11_20.v4: v4: seat cameras 10 cm down; drag x0.651 + final drive 4.3623 (8th 240 mph at redline) for +30 mph -> F1_MercedesAMG_W11_20.v5: v6: camera centred (DB CameraOverrides CamCockpitOffsetX 0) + 5 cm forward (seatCam _43) -> F1_MercedesAMG_W11_20.v6: v9: digidash page (digidash_w11.py, user layout mockup v2) + camera fwd +2 cm + hands together +2 cm"
+        "zip": "F1_MercedesAMG_W11_20.v7",
+        "md5": "2d3ecc74d5bbe5452c028581c9d44c59",
+        "pipeline": "scripts/export_w11.py: Blender dump (54 objects) -> 16 body models + the 4 model discs as attached rotors + own front / rear rims on the AMR Pro skeleton (86 bones, 16 new suspension bones, rocker paddles R under L); artist textures on textured-plastic clones; FH6 window glass on the screen (+ rain pane); clips_w11.py suspension + steering; validate_output.py ALL CHECKS PASSED -> F1_MercedesAMG_W11_20.v2: v2: user feet anchors, driver centred / less recline / hands back 6 cm + together 2 cm; DB build_v2 single-turbo rows -> F1_MercedesAMG_W11_20.v3: v3: feet back 5 cm + right foot at the left foot's height, butt down 3 / forward 1 cm, hands back another 6 cm; DB build_v3 GameTorqueScale 1.9366; thumbnail -> F1_MercedesAMG_W11_20.v4: v4: seat cameras 10 cm down; drag x0.651 + final drive 4.3623 (8th 240 mph at redline) for +30 mph -> F1_MercedesAMG_W11_20.v5: v6: camera centred (DB CameraOverrides CamCockpitOffsetX 0) + 5 cm forward (seatCam _43) -> F1_MercedesAMG_W11_20.v6: v9: digidash page (digidash_w11.py, user layout mockup v2) + camera fwd +2 cm + hands together +2 cm -> F1_MercedesAMG_W11_20.v7: v10: hands down 1.5 cm (steering_pivot_offset OffsetY 0.0112 -> -0.0038)"
       },
-      "status": "F1_MercedesAMG_W11_20.v6 INSTALLED 2026-12-01 (test pending)",
+      "status": "F1_MercedesAMG_W11_20.v7 INSTALLED 2026-12-29 (test pending)",
       "build_history": [
         "c46a04b0faf779e0777cdbbb967cb4ff",
         "fd97df9af51cf01f94d4d2271a076987",
         "247162e7c2a44bbd34d15239115c1e56",
         "1a19bf46baaacd95d9cfd21215d55345",
-        "88da9f7a52d764aa997e7535918f271f"
+        "88da9f7a52d764aa997e7535918f271f",
+        "f8cb81a7f65efb32d7f47fbafb91f142"
+      ]
+    },
+    {
+      "id": 9550,
+      "media": "F1_RedBullRB19MVSP_23",
+      "name": "2023 Red Bull RB19",
+      "source": "custom model (2023 Red Bull RB19, Blender scene; backup copy work/scene_backups/RB19_pre_import_20261203.blend) exported by scripts/export_rb19.py on the stock AST_ValkyrieAMRPro_22 animation / sidecar donor (same-length media name); rows = stock LOT_00_ExigeWTA_18 clone + scripts/rb19_rows.py (own engine 9604 = AMG One 3780 clone with the RB19 curve, 8-speed, 798 kg 45.5 pct, 305/43 + 405/32 R18, aero calibrated to F1 facts); make 302 F1 (made by the W11); spec notes/BUILD_SPEC.md",
+      "files": [
+        "mediapc/Cars/F1_RedBullRB19MVSP_23.zip",
+        "mediapc/Audio/ModularCars/F1_RedBullRB19MVSP_23-Engine.xml (the user's edited W11 pair, copied 2026-12-03)",
+        "mediapc/Audio/ModularCars/F1_RedBullRB19MVSP_23-Model.xml (the user's edited W11 pair, copied 2026-12-03)",
+        "Patches/F1_RedBullRB19MVSP_23.sql"
+      ],
+      "make": {
+        "id": 302,
+        "code": "F1",
+        "name": "F1",
+        "strings": "IDS_DisplayName_302 / IDS_Profile_302 in List_CarMake (EN/GB)"
+      },
+      "manifest_entries": [
+        "game:/media/cars/f1_redbullrb19mvsp_23.zip"
+      ],
+      "anim_config_lines": [
+        "SkeletonDictionary, game:/media/cars/f1_redbullrb19mvsp_23/Scene/animations/Mojo/skeleton.skeld",
+        "ClipDictionary, game:/media/cars/f1_redbullrb19mvsp_23/Scene/animations/Mojo/clip/carclips_9550.clipd"
+      ],
+      "thumbnail": "NONE yet - user takes it from the game's cache after the first garage save",
+      "build": {
+        "zip": "F1_RedBullRB19MVSP_23.v3",
+        "md5": "b8e0e9de00f8226c1424e9b82bfc6e7d",
+        "pipeline": "scripts/export_rb19.py: Blender dump (79 objects) -> 10 body / cabin models + the AMR Pro's rotor / caliper models (no modelled brakes) + own front / rear rims on the AMR Pro skeleton (88 bones, 18 new suspension bones, rocker paddles R under L); artist textures + 6 alpha decal sheets (livery_sticker clones); FH6 window glass on the screen (+ rain pane); clips_rb19.py suspension + steering; validate_output.py ALL CHECKS PASSED -> F1_RedBullRB19MVSP_23.v2: v2: no brakes, rear wheels 2.56 cm in, mesh_23 on the spindle, mesh_2 navy, recline +15 deg, camera -5 cm, user feet -> F1_RedBullRB19MVSP_23.v3: v3: per-object UV ranges (warped decals fix) + mesh_2 solid navy texture (tint was ignored in game)"
+      },
+      "status": "F1_RedBullRB19MVSP_23.v3 INSTALLED 2026-12-03 (test pending)",
+      "build_history": [
+        "1c67591f39e1a64e2044011eef5cb8a8",
+        "5c02530e6973f8c7c995b59132d1acf0"
       ]
     }
   ],
