@@ -2818,11 +2818,11 @@
       ],
       "thumbnail": "user's own Autoshow render from the game cache, stock car, 2026-12-30 (make_thumb_rr01.py), md5 96612b2db1a4cbc1c5cd1574d49896fa",
       "build": {
-        "zip": "RHI_RR01_25.v17",
+        "zip": "RHI_RR01_25.v18",
         "md5": "8dcb2ce053996cf73f5d12bf9af5e935",
-        "pipeline": "import/scripts/export_rr01.py: 169 models, 7 bodies gated by CarBody, no suspension clips; validate_output.py ALL CHECKS PASSED; check_zip_rr01.py read-back passed -> RHI_RR01_25.v2: v2: moving aero, sport gearbox stock, race brakes, kit weights, driver, flag, icon, own far version, two-sided panels, tires to 330 / 440 -> RHI_RR01_25.v3: aero network starts now: one trigger in MojoConfig -> RHI_RR01_25.v4: aero network declares its condition types now -> RHI_RR01_25.v5: aero: no throttle, rudders and vents follow the steering at speed -> RHI_RR01_25.v6: v6: collision shapes per kit, WTAC = Exige suspension, rear wing setting per kit -> RHI_RR01_25.v7: v6: collision shapes per kit, WTAC = Exige suspension, rear wing setting per kit, user's own sound -> RHI_RR01_25.v8: v7: yoke hand rig; engine upgrades stretched to 1600 hp / 9400 rpm -> RHI_RR01_25.v9: v8: hands back 1.5 cm, 2 cm further apart, up 1.5 cm -> RHI_RR01_25.v10: v9: WTAC lap timer live (screen page), hoods in the Hood paint group, hands 1 cm further apart -> 2026-12-30 fix_second_root.py: skeleton.skeld second <root> bone re-parented to bone 0 (crash exe+43c13ee), nothing else changed -> RHI_RR01_25.v12: Pikes Peak on the suspension and anti-roll bars of DAT_269_240Z_72 (4084) except ride height; database only, zip unchanged -> RHI_RR01_25.v13: Pikes Peak weight split 46/54; database only, zip unchanged -> RHI_RR01_25.v14: v12 steering wheel display (user 2026-12-31: mockup 1, flat rpm line) -> RHI_RR01_25.v15: v13 inside mirror aimed at the driver; lap timer on Pikes Peak and GT3 (user 2026-12-31) -> RHI_RR01_25.v16: engine swap 1: Porsche - 4.0L F6 (engine 9023), car zip unchanged -> RHI_RR01_25.v17: v14: engine swap 2 Honda - 2.0L I4 (K20A, id 9024, single + twin turbo, Race billet 1,700 hp); Porsche - 4.0L F6 Race twin turbo 2,000 hp"
+        "pipeline": "import/scripts/export_rr01.py: 169 models, 7 bodies gated by CarBody, no suspension clips; validate_output.py ALL CHECKS PASSED; check_zip_rr01.py read-back passed -> RHI_RR01_25.v2: v2: moving aero, sport gearbox stock, race brakes, kit weights, driver, flag, icon, own far version, two-sided panels, tires to 330 / 440 -> RHI_RR01_25.v3: aero network starts now: one trigger in MojoConfig -> RHI_RR01_25.v4: aero network declares its condition types now -> RHI_RR01_25.v5: aero: no throttle, rudders and vents follow the steering at speed -> RHI_RR01_25.v6: v6: collision shapes per kit, WTAC = Exige suspension, rear wing setting per kit -> RHI_RR01_25.v7: v6: collision shapes per kit, WTAC = Exige suspension, rear wing setting per kit, user's own sound -> RHI_RR01_25.v8: v7: yoke hand rig; engine upgrades stretched to 1600 hp / 9400 rpm -> RHI_RR01_25.v9: v8: hands back 1.5 cm, 2 cm further apart, up 1.5 cm -> RHI_RR01_25.v10: v9: WTAC lap timer live (screen page), hoods in the Hood paint group, hands 1 cm further apart -> 2026-12-30 fix_second_root.py: skeleton.skeld second <root> bone re-parented to bone 0 (crash exe+43c13ee), nothing else changed -> RHI_RR01_25.v12: Pikes Peak on the suspension and anti-roll bars of DAT_269_240Z_72 (4084) except ride height; database only, zip unchanged -> RHI_RR01_25.v13: Pikes Peak weight split 46/54; database only, zip unchanged -> RHI_RR01_25.v14: v12 steering wheel display (user 2026-12-31: mockup 1, flat rpm line) -> RHI_RR01_25.v15: v13 inside mirror aimed at the driver; lap timer on Pikes Peak and GT3 (user 2026-12-31) -> RHI_RR01_25.v16: engine swap 1: Porsche - 4.0L F6 (engine 9023), car zip unchanged -> RHI_RR01_25.v17: v14: engine swap 2 Honda - 2.0L I4 (K20A, id 9024, single + twin turbo, Race billet 1,700 hp); Porsche - 4.0L F6 Race twin turbo 2,000 hp -> RHI_RR01_25.v18: v15: engine numbers: Porsche - 4.0L F6 Race twin turbo 1,900 hp, every part Street / Sport / Race 30 / 63 / 100 %; Honda - 2.0L I4 same part steps, turbo totals unchanged"
       },
-      "status": "RHI_RR01_25.v17 INSTALLED 2026-12-31 (test pending)",
+      "status": "RHI_RR01_25.v18 INSTALLED 2026-12-31 (test pending)",
       "file_history": {
         "Cars/RHI_RR01_25.zip": [
           "00b4b3ddccbb7c3e4a3fb8d3bcd8b5b8",
@@ -2879,6 +2879,12 @@
         ],
         "Audio/ModularCars/POR_997GT3RS_40-Model.xml": [
           "d5b3d0bee3f357e4bff7f4cb1ce3db0f"
+        ],
+        "Audio/ModularCars/HON_K20A-Engine.xml": [
+          "5cd7c368a2c00a105cbbb0f1cc619a61"
+        ],
+        "Audio/ModularCars/HON_K20A-Model.xml": [
+          "20c287d33f99a013b62833979892896c"
         ]
       },
       "build_history": [
@@ -2896,6 +2902,7 @@
         "b76041532d8db6be2a869483cdecdf2e",
         "b76041532d8db6be2a869483cdecdf2e",
         "0e549256cf16db4a0598eacb107d79b8",
+        "8dcb2ce053996cf73f5d12bf9af5e935",
         "8dcb2ce053996cf73f5d12bf9af5e935",
         "8dcb2ce053996cf73f5d12bf9af5e935"
       ]
