@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModularCar>
+  <!-- RST-FH6-PROVENANCE | Original Audio Code by Revolusound Team | Author=Zendo | Pack=1.1 | FileID=b286337f0ddd | Manifest=REVOLUSOUND_PROVENANCE_MANIFEST.txt -->
+  <GranularEngine>
+    <Parameter Name="RPMScalar" Stock="0.95" Street="0.95" Sport="0.95" Race="0.95" />
+    <Channel Name="Engine" Stock="G_I4NC_Asian_Race_2_Eng" Street="G_I4NC_Asian_Race_2_Eng" Sport="G_I4NC_Asian_Sport_5_Eng" Race="G_I4NM_Asian_Street_4_Eng" />
+    <Channel Name="Exhaust" Stock="G_I4NM_Asian_Street_4_Exh" Street="G_I4NC_Asian_Sport_6_Exh" Sport="G_I4NC_Asian_Street_6_Exh" Race="G_I4SCC_Asian_Race_1_Exh" />
+    <Channel Name="Intake" Stock="G_I4NC_Asian_Hatchback_1_Int" Street="G_I4NC_Asian_Sport_5_Int" Sport="G_I4NM_Asian_Sport_2_Int" Race="G_I4NC_Asian_Sport_6_Int" />
+    <Channel Name="InternalL" />
+    <Channel Name="InternalR" />
+    <Channel Name="Turbo" Profile="RST_TBO_I4I5" />
+    <Channel Name="SuperCSC" Profile="HotHatch" />
+    <Channel Name="SuperDSC" Profile="HotHatch" />
+    <Channel Name="Transmission" Profile="HotHatch" />
+  </GranularEngine>
+  <Properties>
+    <Property Name="EngineBank" Value="GS_ModularCar" />
+    <Property Name="Burbles" Value="ModernI4Race" />
+    <Property Name="Backfire" Value="RST_BF_JP_Modern_I4_VTECKNA_S4" />
+    <Property Name="AntiLag" Value="RST_BF_JP_Modern_I4_VTECKNA_S4" />
+    <Property Name="TurboBOV" Value="RST_BOV_I4_Asian_Sututu" />
+    <Property Name="CentrifugalBOV" Value="HotHatch" />
+    <Property Name="ThrottleBody" Value="ThrottleBody_Modern" />
+    <Property Name="Limiter" Value="Limiter_Modern" />
+    <Property Name="GearCrack" Value="None" />
+  </Properties>
+</ModularCar>
+

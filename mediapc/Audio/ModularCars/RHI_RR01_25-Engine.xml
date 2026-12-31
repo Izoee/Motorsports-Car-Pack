@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModularCar>
+  <GranularEngine>
+    <Parameter Name="RPMScalar" Stock="0.95" Street="0.95" Sport="0.95" Race="0.95" />
+    <Channel Name="Engine" Stock="G_V8NM_American_Race_4_Eng" Street="G_V8NM_American_Race_4_Eng" Sport="G_V8NM_American_Race_4_Eng" Race="G_V8NM_American_Race_4_Eng" />
+    <Channel Name="Exhaust" Stock="G_V8NM_American_Muscle_11_Exh" Street="G_V8NM_American_Race_6_Exh" Sport="G_V8NM_American_Race_12_Exh" Race="G_V8NM_European_Race_4_Exh" />
+    <Channel Name="Intake" Stock="G_V8NM_American_Race_10_Int" Street="G_V8NM_European_Hypercar_1_Exh" Sport="G_V8NM_European_Supercar_2_Exh" Race="G_V8NM_American_Race_3_Exh" />
+    <Channel Name="InternalL" />
+    <Channel Name="InternalR" />
+    <Channel Name="Turbo" Profile="RST_TBO_Big" />
+    <Channel Name="SuperCSC" Profile="Muscle" />
+    <Channel Name="SuperDSC" Profile="Muscle" />
+    <Channel Name="Transmission" Profile="Race" />
+  </GranularEngine>
+  <Properties>
+    <Property Name="EngineBank" Value="GS_ModularCar" />
+    <Property Name="Burbles" Value="ModernV8Muscle" />
+    <Property Name="Backfire" Value="RST_BF_US_Neo_V8_PandB_S1" />
+    <Property Name="AntiLag" Value="RST_BF_US_Neo_V8_PandB_S1" />
+    <Property Name="TurboBOV" Value="Muscle" />
+    <Property Name="CentrifugalBOV" Value="Muscle" />
+    <Property Name="ThrottleBody" Value="ThrottleBody_Modern" />
+    <Property Name="Limiter" Value="Limiter_Modern" />
+    <Property Name="GearCrack" Value="DCT" />
+    <Property Name="IdleRPM" Value="700" />
+  </Properties>
+</ModularCar>

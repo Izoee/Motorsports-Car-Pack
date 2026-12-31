@@ -361,3 +361,6 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# zips: stored in the GitHub release 'pack-files', see publish_pack.py
+/mediapc/**/*.zip
+!/mediapc/Stripped/StringTables/*.zip
